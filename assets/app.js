@@ -318,7 +318,8 @@ if (window.gsap && window.ScrollTrigger && !reduced) {
     scrollTrigger: { trigger: ".manifest__text", start: "top 78%", end: "bottom 45%", scrub: true } });
 
   const mm = gsap.matchMedia();
-  mm.add("(min-width: 901px)", () => {
+  // trilho fixado só quando a tela tem altura pra caber os cards; senão vira arraste lateral (CSS)
+  mm.add("(min-width: 901px) and (min-height: 600px)", () => {
     const track = $("#lely-track");
     const dist = () => track.scrollWidth - innerWidth;
     gsap.to(track, { x: () => -dist(), ease: "none",
@@ -330,3 +331,28 @@ if (window.gsap && window.ScrollTrigger && !reduced) {
 } else {
   document.documentElement.classList.add("no-motion");
 }
+
+/* ---------- trilho Lely: arrastar com o mouse quando vira rolagem lateral ---------- */
+(() => {
+  const t = document.getElementById("lely-track");
+  if (!t) return;
+  let down = false, sx = 0, sl = 0, moved = false;
+  t.addEventListener("pointerdown", (e) => {
+    if (e.pointerType !== "mouse" || getComputedStyle(t).overflowX !== "auto") return;
+    down = true; moved = false; sx = e.clientX; sl = t.scrollLeft;
+    t.style.scrollSnapType = "none"; t.style.cursor = "grabbing";
+  });
+  addEventListener("pointermove", (e) => {
+    if (!down) return;
+    const dx = e.clientX - sx;
+    if (Math.abs(dx) > 4) moved = true;
+    t.scrollLeft = sl - dx;
+  });
+  addEventListener("pointerup", () => {
+    if (!down) return;
+    down = false; t.style.cursor = ""; t.style.scrollSnapType = "";
+  });
+  // não abre o link se foi arraste
+  t.addEventListener("click", (e) => { if (moved) { e.preventDefault(); moved = false; } }, true);
+  t.addEventListener("dragstart", (e) => e.preventDefault());
+})();
