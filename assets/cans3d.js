@@ -1,6 +1,6 @@
 /* Bombonas 3D da calculadora (Three.js).
-   Uma bombona por produto, no tamanho da embalagem sugerida,
-   com o líquido na cor do produto subindo conforme o consumo do mês. */
+   Uma bombona por produto, com o líquido na cor do produto subindo
+   conforme o consumo do mês (escala fixa: 600 vacas, 3 ordenhas = cheia). */
 import * as THREE from "three";
 import { RoundedBoxGeometry } from "three/addons/geometries/RoundedBoxGeometry.js";
 
@@ -104,7 +104,7 @@ function roundRect(ctx, x, y, w, h, r) {
 
 /* ---------- bombona ---------- */
 function makeCan(item) {
-  const [w, h, d] = DIMS[item.pack.size];
+  const [w, h, d] = DIMS[50];
   const root = new THREE.Group();
   const col = new THREE.Color(item.color);
 
@@ -192,7 +192,7 @@ function fitCamera(totalW, maxH) {
 
 function update(items) {
   if (!items || !items.length) return;
-  const sig = items.map((i) => i.name + ":" + i.pack.size).join("|");
+  const sig = items.map((i) => i.name).join("|");
   if (sig !== signature) {
     cans.forEach(disposeCan);
     cans = items.map(makeCan);
@@ -203,7 +203,7 @@ function update(items) {
   cans.forEach((c, i) => {
     const it = items[i];
     c.item = it;
-    c.target = Math.max(0.04, Math.min(1, it.litros / (it.pack.size * it.pack.n)));
+    c.target = Math.max(0.03, Math.min(1, it.fill ?? 0));
     drawLabel(c, it);
   });
   wake();

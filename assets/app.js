@@ -261,7 +261,13 @@ function render() {
   ].filter((l) => l !== null).join("\n");
   const wa = $("#out-wa"); wa.href = waLink(msg); wa.target = "_blank"; wa.rel = "noopener";
 
-  window.__protocolo = items.filter((i) => i.litros != null);
+  // escala fixa do enchimento: o mesmo protocolo no máximo (600 vacas, 3 ordenhas),
+  // assim o líquido sobe quando o consumo sobe e desce quando cai
+  const ref = {};
+  compute({ ...f, vacas: 600, ordenhas: 3 }).forEach((i) => { if (i.litros != null) ref[i.name] = i.litros; });
+  window.__protocolo = items.filter((i) => i.litros != null)
+    // raiz quadrada: rebanho pequeno ainda aparece na bombona, sem perder a ordem (mais litro = mais cheio)
+    .map((i) => ({ ...i, fill: Math.sqrt(Math.min(1, i.litros / Math.max(ref[i.name] || i.litros, 0.001))) }));
   window.dispatchEvent(new CustomEvent("protocolo", { detail: window.__protocolo }));
 }
 
