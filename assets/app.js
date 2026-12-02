@@ -34,10 +34,6 @@ const ETAPAS = [
       text: "Pré-dipping econômico e eficaz. Com o copo espumador Kersia, cerca de 1,5 ml por vaca em cada ordenha." },
     { name: "DERMISAN", base: "Limpeza + desinfecção", tag: "Com toalha",
       text: "Máxima higiene do teto antes da ordenha. Higieniza também as mãos do ordenhador e as toalhas." },
-    { name: "HYPRA'ZUR", base: "Higiene de toalhas de tecido", tag: "Toalhas",
-      text: "Age fundo na fibra, higieniza e branqueia as toalhas, que voltam prontas pra próxima ordenha." },
-    { name: "MAXI CONTACT", base: "Ácido lático · Kersia Classic", tag: "Espuma",
-      text: "Higiene e hidratação do ácido lático com consumo baixo, porque é aplicado em espuma." },
     { name: "PRIMA CONTACT", base: "Clorexidina · Kersia Classic", tag: "Espuma",
       text: "A eficiência da clorexidina sem agredir o teto, com aplicação em espuma." },
   ]},
@@ -48,40 +44,40 @@ const ETAPAS = [
       text: "Referência em pós-dipping. Forte ação germicida pra muito barro e sujeira ou teto que pede cuidado especial." },
     { name: "HM VIR FILM +", base: "Higiene + óleo de menta + marcador", tag: "Fechamento",
       text: "A menta refresca e ajuda o esfíncter a fechar mais rápido. O efeito marcador mostra quais tetos foram tratados." },
-    { name: "GOLDEN MIX", base: "Dióxido de cloro", tag: "Película",
+    { name: "GOLDEN MIX", base: "Dióxido de cloro · Base + Activ", tag: "Película",
       text: "Forma uma película fina, de baixa aderência à sujeira, e mantém a pele do teto macia." },
-    { name: "LACTO GOLD GREEN", base: "Ácido lático + salicílico + aloe vera + menta", tag: "Completo",
-      text: "O produto mais completo da linha Kersia Classic, referência em qualidade de pós-dipping." },
     { name: "LACTO GOLD", base: "Ácido lático + aloe vera + camomila", tag: "Hidratação",
       text: "Alta hidratação e efeito barreira pra quem tem teto ressecado e não abre mão da higiene." },
-    { name: "UDDERDIP", base: "Triclorocarbanilida", tag: "Econômico",
-      text: "Economia com qualidade: higiene do teto sem abrir mão da hidratação." },
+    { name: "DUOSHIELD", base: "Linha Kersia", tag: "Pós-dipping",
+      text: "Pós-dipping da linha Kersia. O consultor indica quando ele é a melhor escolha pro seu rebanho." },
   ]},
   { id: "lav", title: "Lavagem da ordenhadeira", sub: "Depois de cada ordenha, alternando os produtos.", items: [
-    { name: "HYPROCLOR BR", base: "Alcalino clorado", tag: "Gordura e proteína",
+    { name: "HYPROCLOR", base: "Alcalino clorado", tag: "Gordura e proteína",
       text: "Tira gordura e proteína do circuito. Base do método de Alternância Diária." },
-    { name: "HYPRACID BR", base: "Ácido", tag: "Minerais",
+    { name: "HYPRACID", base: "Ácido", tag: "Minerais",
       text: "Remove a pedra do leite e os resíduos minerais, com menos agressão a borrachas e mangueiras." },
     { name: "ALCAPLUS · ACIDPLUS", base: "Alcalino clorado · ácido · Kersia Classic", tag: "Classic",
       text: "Dupla pra utensílios, tanques e sistemas CIP. Limpeza completa com ótimo custo." },
+    { name: "ROBOLIN · ROBOCID", base: "Alcalino não clorado · ácido fosfórico", tag: "Robô",
+      text: "Dupla feita pro circuito do robô de ordenha: o alcalino limpa sem agredir borracha e silicone, o ácido tira o calcário." },
   ]},
   { id: "tan", title: "Tanque e instalações", sub: "Resfriador, utensílios, piso e paredes.", items: [
-    { name: "DEPTAL U", base: "Limpeza manual", tag: "Tanque",
+    { name: "DEPTAL U BR", base: "Limpeza manual", tag: "Tanque",
       text: "Limpeza manual do tanque de leite, utensílios e superfícies em geral." },
-    { name: "DEPTIL PA 5", base: "Sanitizante", tag: "Sanitização",
+    { name: "DEPTIL", base: "Sanitizante", tag: "Sanitização",
       text: "Bactericida, fungicida e virucida para equipamentos e instalações." },
-    { name: "DAIRY NET", base: "Alcalino desincrustante", tag: "Instalações",
+    { name: "DAIRY-NET", base: "Alcalino desincrustante", tag: "Instalações",
       text: "Limpeza pesada de piso, azulejo, parede, contenção e estrutura metálica da sala de ordenha." },
-    { name: "TOP PLUS · CLEAN PLUS", base: "Detergentes neutros · Kersia Classic", tag: "Classic",
-      text: "Neutros, espumantes e desengordurantes pra limpeza manual de tanque, peças e superfícies." },
+    { name: "NEUTRO PRO", base: "Detergente neutro", tag: "Limpeza manual",
+      text: "Detergente neutro pra limpeza manual do dia a dia. O consultor orienta a diluição certa." },
+    { name: "BOMBA DOSADORA HYPRED", base: "Equipamento", tag: "Dosagem",
+      text: "Dosa o produto de lavagem na medida certa, sem desperdício e sem erro de mão." },
   ]},
   { id: "sau", title: "Cascos e nutrição", sub: "Saúde do rebanho fora da sala de ordenha.", items: [
     { name: "PODOCUR SV", base: "Saúde dos cascos", tag: "Pedilúvio",
       text: "Prevenção e tratamento de problemas de casco, com economia e mais produtividade." },
     { name: "HYDRAFEED", base: "Linha Hy-Diet", tag: "Suplemento",
       text: "Suplementação estratégica pra hidratação e desempenho de bezerras e vacas leiteiras." },
-    { name: "LINHA BOLUS", base: "Linha Hy-Diet", tag: "Suplemento",
-      text: "Bolus pra suplementar vacas em momentos críticos, reduzindo distúrbios e perdas." },
   ]},
 ];
 
@@ -90,25 +86,51 @@ const ETAPAS = [
    --------------------------------------------------------- */
 const CALC = {
   dias: 30,
-  embalagens: [5, 20, 50],                         // litros
-  pre: { "PREFOAM +": 1.5, "MAXI CONTACT": 2, "DERMISAN": 5 },   // ml/vaca/ordenha (PREFOAM + = fabricante)
+  pre: { "PREFOAM +": 1.5, "DERMISAN": 5 },        // ml/vaca/ordenha (PREFOAM + = fabricante)
   pos: { imersao: 8, roboSpray: 6 },               // ml/vaca/ordenha
   posPorDesafio: {
     normal:    { name: "IODYPRO",       why: "Iodo com hidratação, pra rotina do dia a dia." },
     mastite:   { name: "HM VIR FILM +", why: "Ajuda o teto a fechar mais rápido e marca quem foi tratado." },
     sujidade:  { name: "FILMADINE",     why: "Ação germicida forte pra quando o barro aperta." },
     ressecado: { name: "LACTO GOLD",    why: "Hidratação e efeito barreira pra recuperar a pele do teto." },
-    economia:  { name: "UDDERDIP",      why: "Higiene com hidratação e o menor custo por vaca." },
+    economia:  { name: "LACTO GOLD",    why: "Menor custo por litro da linha, sem abrir mão da hidratação." },
   },
+  // dupla de lavagem por tipo de ordenha [alcalino, ácido]
+  lavagemPorSistema: { balde: ["ALCAPLUS", "ACIDPLUS"], canalizada: ["HYPROCLOR", "HYPRACID"], robo: ["ROBOLIN", "ROBOCID"] },
   lavagem: { aguaPadrao: { balde: 20, canalizada: 80, robo: 25 }, lavagensDia: { robo: 3 }, concentracao: 0.005 },
 };
 
+/* ---------------------------------------------------------
+   Tabela de preços (preço varejo, tabela 7/2023 enviada pelo Hugo).
+   DESATUALIZADA: trocar pelos valores novos quando chegarem.
+   q = tamanho da embalagem (kg ou L; na conta, 1 kg ≈ 1 L), p = preço em R$.
+   p: 0 = sem preço na tabela → aparece "sob consulta".
+   --------------------------------------------------------- */
+const TABELA = "7/2023";
+const PRECOS = {
+  "PREFOAM +":     { un: "kg", emb: [{ q: 10, p: 409.57 }] },
+  "DERMISAN":      { un: "kg", emb: [{ q: 22, p: 1591.61 }] },
+  "IODYPRO":       { un: "kg", emb: [{ q: 23, p: 799.82 }] },
+  "HM VIR FILM +": { un: "kg", emb: [{ q: 20, p: 855.20 }, { q: 80, p: 2310.00 }] },
+  "FILMADINE":     { un: "kg", emb: [{ q: 22, p: 0 }] },
+  "LACTO GOLD":    { un: "L",  emb: [{ q: 20, p: 564.99 }, { q: 50, p: 1051.37 }] },
+  "HYPROCLOR":     { un: "kg", emb: [{ q: 60, p: 977.27 }] },
+  "HYPRACID":      { un: "kg", emb: [{ q: 24, p: 618.86 }] },
+  "ROBOLIN":       { un: "kg", emb: [{ q: 27, p: 1441.41 }] },
+  "ROBOCID":       { un: "kg", emb: [{ q: 23, p: 1189.56 }] },
+  "ALCAPLUS":      { un: "L",  emb: [{ q: 20, p: 434.24 }, { q: 50, p: 793.31 }] },
+  "ACIDPLUS":      { un: "L",  emb: [{ q: 20, p: 456.08 }, { q: 50, p: 1198.89 }] },
+};
+// Preço só aparece com ?precos no link enquanto a tabela estiver desatualizada.
+// Quando chegar a tabela nova, trocar para: const MOSTRAR_PRECOS = true;
+const MOSTRAR_PRECOS = new URLSearchParams(location.search).has("precos");
+
 // Cor do líquido de cada produto (lista e bombonas 3D)
 const COR = {
-  "PREFOAM +": "#EEDB8A", "MAXI CONTACT": "#F1E3A4", "DERMISAN": "#9FD3E6",
-  "IODYPRO": "#8E3A12", "HM VIR FILM +": "#2FA35A", "FILMADINE": "#C0701F",
-  "LACTO GOLD": "#E3B53A", "UDDERDIP": "#3C8DBC",
-  "HYPROCLOR BR": "#5E9BDB", "HYPRACID BR": "#E0533F",
+  "PREFOAM +": "#EEDB8A", "DERMISAN": "#9FD3E6",
+  "IODYPRO": "#8E3A12", "HM VIR FILM +": "#2FA35A", "FILMADINE": "#C0701F", "LACTO GOLD": "#E3B53A",
+  "HYPROCLOR": "#5E9BDB", "HYPRACID": "#E0533F", "ROBOLIN": "#6FA8DC", "ROBOCID": "#D9634C",
+  "ALCAPLUS": "#7FB3E0", "ACIDPLUS": "#E57B62",
 };
 
 /* ---------- helpers ---------- */
@@ -117,12 +139,30 @@ const waLink = (msg) => `https://wa.me/${WHATSAPP}?text=${encodeURIComponent(msg
 const fmt = (n) => n.toLocaleString("pt-BR", { maximumFractionDigits: n < 10 ? 1 : 0 });
 const reduced = matchMedia("(prefers-reduced-motion: reduce)").matches;
 
-function pack(litros) {
-  const s = CALC.embalagens;
-  const fit = s.find((x) => x >= litros);
-  if (fit) return { size: fit, n: 1, label: `1 bombona de ${fit} L` };
-  const big = s[s.length - 1], n = Math.ceil(litros / big);
-  return { size: big, n, label: `${n} bombonas de ${big} L` };
+const brl = (n) => n.toLocaleString("pt-BR", { style: "currency", currency: "BRL" });
+
+/* Embalagens pra cobrir a quantidade, na combinação mais barata
+   (ex.: 120 L de LACTO GOLD → 2 × 50 L + 1 × 20 L). */
+function pack(name, qtd) {
+  const t = PRECOS[name];
+  if (!t) return null;
+  const emb = [...t.emb].sort((a, b) => b.q - a.q);
+  const big = emb[0], small = emb[emb.length - 1];
+  let best = null;
+  for (let nb = 0; nb <= Math.ceil(qtd / big.q); nb++) {
+    const resto = Math.max(0, qtd - nb * big.q);
+    const ns = emb.length > 1 ? Math.ceil(resto / small.q) : 0;
+    if (emb.length === 1 && nb * big.q < qtd) continue;
+    const custo = nb * big.p + (emb.length > 1 ? ns * small.p : 0);
+    const vol = nb * big.q + (emb.length > 1 ? ns * small.q : 0);
+    if (!best || custo < best.custo || (custo === best.custo && vol < best.vol)) best = { nb, ns, custo, vol };
+  }
+  const partes = [];
+  if (best.nb) partes.push(`${best.nb} × ${big.q} ${t.un}`);
+  if (emb.length > 1 && best.ns) partes.push(`${best.ns} × ${small.q} ${t.un}`);
+  // tamanho/quantidade da maior embalagem usada, pras bombonas 3D
+  const size = best.nb ? big.q : small.q, n = best.nb + (emb.length > 1 ? best.ns : 0);
+  return { label: partes.join(" + "), custo: best.custo, semPreco: t.emb.some((e) => !e.p), size, n, un: t.un };
 }
 
 /* ---------- WhatsApp ---------- */
@@ -200,6 +240,7 @@ function read() {
     casco: d.get("casco") === "on",
     agua: parseInt(d.get("agua"), 10) || null,
     fazenda: (d.get("fazenda") || "").trim(),
+    meses: parseInt(d.get("meses"), 10) || 1,
   };
 }
 
@@ -210,9 +251,8 @@ function compute(f) {
   if (f.sistema === "robo") {
     items.push({ step: "Pré-ordenha", name: "Escovas do robô", note: "incluso" });
   } else {
-    const name = f.toalha ? "DERMISAN" : (f.desafio === "economia" ? "MAXI CONTACT" : "PREFOAM +");
+    const name = f.toalha ? "DERMISAN" : "PREFOAM +";
     items.push({ step: "Pré-dipping", name, litros: L(CALC.pre[name]) });
-    if (f.toalha) items.push({ step: "Toalhas", name: "HYPRA'ZUR", note: "por lavagem" });
   }
   const pos = CALC.posPorDesafio[f.desafio];
   items.push({ step: f.sistema === "robo" ? "Pós-dipping no spray do robô" : "Pós-dipping", name: pos.name,
@@ -221,12 +261,18 @@ function compute(f) {
   const agua = f.agua || CALC.lavagem.aguaPadrao[f.sistema];
   const lav = CALC.lavagem.lavagensDia[f.sistema] || f.ordenhas;
   const metade = (agua * lav * CALC.dias / 2) * CALC.lavagem.concentracao;
-  items.push({ step: "Lavagem · alcalino", name: "HYPROCLOR BR", litros: metade });
-  items.push({ step: "Lavagem · ácido", name: "HYPRACID BR", litros: metade });
-  items.push({ step: "Tanque e utensílios", name: "DEPTAL U", note: "conforme uso" });
+  const [alc, aci] = CALC.lavagemPorSistema[f.sistema];
+  items.push({ step: "Lavagem · alcalino", name: alc, litros: metade });
+  items.push({ step: "Lavagem · ácido", name: aci, litros: metade });
+  items.push({ step: "Tanque e utensílios", name: "DEPTAL U BR", note: "conforme uso" });
   if (f.casco) items.push({ step: "Cascos", name: "PODOCUR SV", note: "na visita" });
 
-  items.forEach((i) => { if (i.litros != null) { i.pack = pack(i.litros); i.color = COR[i.name] || "#cccccc"; } });
+  items.forEach((i) => {
+    if (i.litros == null) return;
+    i.pack = pack(i.name, i.litros);                    // embalagem de 1 mês (bombonas 3D)
+    i.periodo = pack(i.name, i.litros * f.meses);       // embalagens do período escolhido
+    i.color = COR[i.name] || "#cccccc";
+  });
   return items;
 }
 
@@ -238,25 +284,48 @@ function render() {
   $("#t-toalha").classList.toggle("is-off", f.sistema === "robo");
   if (f.sistema === "robo") form.toalha.checked = false;
 
+  const M = f.meses;
+  const periodoTxt = M === 1 ? "1 mês" : `${M} meses`;
   $("#out-resumo").textContent = `${f.vacas} vacas · ${f.ordenhas}×/dia`;
-  $("#out-list").innerHTML = items.map((i) => `
+  $("#out-plbl").textContent = M === 1 ? "Seu mês de ordenha" : `Sua ordenha em ${periodoTxt}`;
+  $("#out-list").innerHTML = items.map((i) => {
+    const qt = i.litros != null ? fmt(i.litros * M) + " L" : i.note;
+    const pk = i.periodo ? i.periodo.label + (MOSTRAR_PRECOS ? (i.periodo.semPreco ? " · sob consulta" : " · " + brl(i.periodo.custo)) : "") : "";
+    return `
     <li class="${i.litros == null ? "is-note" : ""}">
       <span class="dot" style="background:${i.color || "transparent"};${i.color ? "" : "border:1.5px solid rgba(255,255,255,.35)"}"></span>
       <span class="nm">${i.name}</span>
-      <span class="qt">${i.litros != null ? fmt(i.litros) + " L" : i.note}</span>
+      <span class="qt">${qt}</span>
       <span class="st">${i.step}</span>
-      <span class="pk">${i.pack ? i.pack.label : ""}</span>
-    </li>`).join("");
+      <span class="pk">${pk}</span>
+    </li>`;
+  }).join("");
 
-  const total = items.reduce((s, i) => s + (i.litros || 0), 0);
+  const total = items.reduce((s, i) => s + (i.litros || 0), 0) * M;
   animateNumber($("#out-total"), lastTotal, total); lastTotal = total;
+
+  // valor: soma das embalagens do período, dividida pelos meses (boleto mensal)
+  const comPreco = items.filter((i) => i.periodo && !i.periodo.semPreco);
+  const semPreco = items.filter((i) => i.periodo && i.periodo.semPreco).map((i) => i.name);
+  const valorTotal = comPreco.reduce((s, i) => s + i.periodo.custo, 0);
+  const box = $("#out-preco");
+  box.hidden = !MOSTRAR_PRECOS;
+  if (MOSTRAR_PRECOS) {
+    $("#out-mes").textContent = brl(valorTotal / M);
+    $("#out-ptotal").textContent = M === 1 ? "pagamento único" : `${M}× · total ${brl(valorTotal)}`;
+    $("#out-pnota").textContent = `Tabela de referência ${TABELA}, sujeita a atualização.` +
+      (semPreco.length ? ` ${semPreco.join(", ")} sob consulta, fora do valor.` : "") +
+      " Itens “conforme uso” e “na visita” entram no orçamento final.";
+  }
 
   const msg = [
     "Olá! Fiz a simulação no site da Agro Reis.",
     f.fazenda ? `Fazenda: ${f.fazenda}` : null,
     `Rebanho: ${f.vacas} vacas em lactação, ${f.ordenhas} ordenhas/dia, ${SIS[f.sistema]}.`,
+    `Período: ${periodoTxt}.`,
     "", "Protocolo sugerido:",
-    ...items.map((i) => `• ${i.name} (${i.step.toLowerCase()}): ${i.litros != null ? fmt(i.litros) + " L/mês" : i.note}`),
+    ...items.map((i) => `• ${i.name} (${i.step.toLowerCase()}): ${i.litros != null ? `${fmt(i.litros * M)} L (${i.periodo.label})` : i.note}`),
+    MOSTRAR_PRECOS ? `\nEstimativa: ${brl(valorTotal / M)} por mês${M > 1 ? ` (${M}×, total ${brl(valorTotal)})` : ""}.` : null,
     "", "Quero confirmar as quantidades e receber um orçamento.",
   ].filter((l) => l !== null).join("\n");
   const wa = $("#out-wa"); wa.href = waLink(msg); wa.target = "_blank"; wa.rel = "noopener";
@@ -294,6 +363,7 @@ form.addEventListener("input", (e) => {
   render();
 });
 form.addEventListener("change", render);
+$("#period").addEventListener("change", render);
 form.addEventListener("submit", (e) => e.preventDefault());
 form.querySelectorAll("[data-step]").forEach((b) =>
   b.addEventListener("click", () => setVacas((parseInt(form.vacas.value, 10) || 0) + parseInt(b.dataset.step, 10))));

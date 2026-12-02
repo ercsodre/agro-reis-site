@@ -87,7 +87,7 @@ function drawLabel(c, item) {
   const lw2 = ctx.measureText(liters).width;
   ctx.font = "600 26px Switzer, Arial, sans-serif";
   ctx.fillText("por mês", 26 + lw2 + 16, H - 70);
-  ctx.fillText(item.pack.n > 1 ? `${item.pack.n} × ${item.pack.size} L` : `bombona ${item.pack.size} L`, 26 + lw2 + 16, H - 38);
+  ctx.fillText(item.pack ? item.pack.label : "", 26 + lw2 + 16, H - 38);
   c.tex.needsUpdate = true;
 }
 

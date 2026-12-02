@@ -236,6 +236,19 @@ h1, h2, h3, p { margin: 0; }
 .plist .pk { grid-column: 3; grid-row: 2; font-size: 13px; color: rgba(255,255,255,.65); text-align: right; white-space: nowrap; }
 .plist li.is-note .qt { font-size: 14px; font-weight: 500; color: rgba(255,255,255,.7); }
 .stage__note { margin-top: 14px; font-size: 13.5px; line-height: 1.45; color: rgba(255,255,255,.6); }
+.period { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-top: 16px; }
+.period__lbl { font-size: 13.5px; font-weight: 500; color: rgba(255,255,255,.7); margin-right: 4px; }
+.period label { position: relative; cursor: pointer; }
+.period input { position: absolute; inset: 0; opacity: 0; margin: 0; cursor: pointer; }
+.period label span { display: inline-block; padding: 8px 14px; border-radius: 999px; border: 1.5px solid rgba(255,255,255,.28); font-size: 14px; font-weight: 600; transition: all .15s; }
+.period input:checked + span { background: var(--yolk); border-color: var(--yolk); color: var(--ink); }
+.period input:focus-visible + span { outline: 3px solid var(--sky); outline-offset: 2px; }
+.price { background: rgba(255,255,255,.08); border: 1px solid rgba(255,255,255,.16); border-radius: 18px; padding: 18px 20px; margin: 0 0 18px; display: grid; grid-template-columns: 1fr auto; gap: 2px 16px; align-items: end; }
+.price[hidden] { display: none; }
+.price__lbl { grid-column: 1 / -1; font-size: 14px; font-weight: 500; color: rgba(255,255,255,.7); }
+.price__val { font: 400 clamp(38px, 4vw, 54px)/1 var(--display); color: var(--yolk); }
+.price__tot { font-size: 14px; font-weight: 600; color: rgba(255,255,255,.85); text-align: right; padding-bottom: 6px; }
+.price__note { grid-column: 1 / -1; margin-top: 8px; font-size: 12.5px; line-height: 1.4; color: rgba(255,255,255,.6); }
 
 /* ================= HOW ================= */
 .how { padding: clamp(80px, 10vw, 130px) 0; background: #fff; }
@@ -341,6 +354,9 @@ h1, h2, h3, p { margin: 0; }
   .herd__num input { font-size: 64px; }
   .stage__box { padding: 22px 18px; border-radius: 22px; }
   .stage__3d { margin: 8px -18px 0; height: 230px; }
+  .period__lbl { flex-basis: 100%; }
+  .period label { flex: 1; }
+  .period label span { display: block; text-align: center; }
   .how__list { grid-template-columns: 1fr; }
   .contact__list { grid-template-columns: 1fr; }
   .contact__map iframe { height: 320px; }
